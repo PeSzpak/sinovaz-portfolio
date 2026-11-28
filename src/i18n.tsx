@@ -142,7 +142,7 @@ const pt = {
   hero: {
     first: 'Pedro',
     last: 'Szpak',
-    line: 'Desenvolvedor de software. Backend, dados e IA.',
+    line: 'Engenheiro de IA. Backend e dados.',
     sub: 'Construo APIs, pipelines e sistemas que ficam de pé quando ninguém está olhando. São José dos Pinhais, PR.',
     seeCases: 'Ver os casos',
     cv: 'Baixar CV',
@@ -183,7 +183,7 @@ const pt = {
     {
       when: '2026 — hoje',
       company: 'Recall Consultoria',
-      role: 'Desenvolvedor de software, squad de IA',
+      role: 'Engenheiro de IA',
       where: 'Curitiba, PR',
       points: [
         'Servidores MCP em TypeScript que dão ao assistente interno acesso seguro ao CRM e aos pareceres, com cada usuário vendo só os próprios casos.',
@@ -335,7 +335,7 @@ const en: Dict = {
   hero: {
     first: 'Pedro',
     last: 'Szpak',
-    line: 'Software developer. Backend, data and AI.',
+    line: 'AI engineer. Backend and data.',
     sub: 'I build APIs, pipelines and systems that stay up when nobody is watching. Based near Curitiba, Brazil.',
     seeCases: 'See the cases',
     cv: 'Download CV',
@@ -373,7 +373,7 @@ const en: Dict = {
     {
       ...pt.jobs[0],
       when: '2026 — now',
-      role: 'Software developer, AI squad',
+      role: 'AI engineer',
       points: [
         'TypeScript MCP servers that give the internal assistant safe access to the CRM and legal reports, scoped so each user only sees their own cases.',
         'LLM pipeline for pre-analysis of court cases, with queues and failure reprocessing.',
